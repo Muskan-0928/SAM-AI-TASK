@@ -1,0 +1,17 @@
+# 🤖 PyBot: Rule-Based Chatbot
+
+A chatbot built with Python in Google Colab.
+
+## Features
+- Greetings and small talk with varied replies
+- Remembers the user's name during a chat
+- Shows date and time (IST)
+- Tells jokes
+- Solves calculations with two numbers
+- Saves chat history to a file
+
+## Concepts Used
+if-elif, functions, loops, input/output, regular expressions, file handling
+
+## How to Run
+Open the notebook in Google Colab, run the cell and type `help`.
