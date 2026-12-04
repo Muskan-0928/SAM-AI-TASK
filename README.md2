@@ -1,1 +1,35 @@
+# 📝 Task 3: Advanced Word Counter
 
+A Python program built in Google Colab that reads a text file, counts its words and analyzes its content.
+
+## 🎯 Objective
+- Read the content of a text file
+- Split the content into words and count them
+- Handle exceptions such as file not found
+
+## ✨ Features
+- Counts words, unique words, characters, lines, sentences and paragraphs
+- Shows average word length, longest word and reading time
+- Charts the most frequent words
+- Searches for a word and shows matching lines
+- Compares the vocabulary of two files
+- Downloads an analysis report
+
+## 🛠️ Technologies Used
+Python, Google Colab, Matplotlib, Regular Expressions, collections.Counter
+
+## ▶️ How to Run
+1. Open `Task3_Word_Counter.ipynb` in Google Colab.
+2. Run the code cell.
+3. Upload a `.txt` file such as `sample.txt`.
+4. Choose an option from the menu (1-7).
+
+## 📂 Files
+| File | Description |
+|---|---|
+| `Task3_Word_Counter.ipynb` | Source code |
+| `sample.txt` | Sample file for testing |
+| `README.md` | Project documentation |
+
+## 👤 Author
+Muskan Pandey
